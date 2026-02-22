@@ -1,0 +1,14 @@
+{
+  "users": {
+    "YOUR_TG_ID": {
+      "rules": [
+        {
+          "group_id": -100123456789,
+          "user_id": 123456789,
+          "keywords": ["*"]
+        }
+      ],
+      "notify_targets": [-100987654321]
+    }
+  }
+}

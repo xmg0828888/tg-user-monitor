@@ -1,0 +1,4 @@
+.env
+bot.session*
+__pycache__/
+*.pyc
